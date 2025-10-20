@@ -34,9 +34,10 @@
 ## 4. Kinnita lisamine
 
 - Kui laul on edukalt lisatud, ilmub teade ekraanile:  
-  **"Laul lisatud playlisti [playlisti nimi]"**
+  **"Lisatud esitusloendisse "[playlisti nimi]"**
 
-![Spotify playlisti lisamine](https://user-images.githubusercontent.com/placeholder/spotify_playlist_example.png)
+![Spotify ekraanipilt](https://raw.githubusercontent.com/evavidevik/spotify_playlisti_juhend/refs/heads/main/IMG_1061.jpg)
+
 
 ---
 
